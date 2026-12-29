@@ -1,0 +1,1 @@
+{"ok":false,"reason":"BadAmountBinding","error":"HostError: Error(Auth, InvalidAction) (custom account BadAmountBinding #4)","rejected":true,"stage":"simulate2","contractErrorCode":4,"expected":true}

@@ -1,0 +1,1 @@
+{"ok":false,"reason":"PROOF_WITNESS_FAILED","error":"Circuit refused to create a proof (private policy violated): Error: Assert Failed. Error in template ZkAgentPayPolicy_147 line: 83"}

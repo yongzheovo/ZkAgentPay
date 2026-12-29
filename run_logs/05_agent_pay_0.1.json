@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "intent": {
+    "payee": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK",
+    "amount_usdc": "0.1",
+    "purpose": "调用数据接口",
+    "parser": "ollama:qwen3vl-8b:latest+regex-fill"
+  },
+  "payment": {
+    "ok": true,
+    "txHash": "d76acd24c74997441f6d875bc8e11b073bde860462cd6843e479daa0264a1ecc",
+    "status": "SUCCESS",
+    "ledger": 6506790,
+    "from": "CDNTRSVXDL4S6FMSDNTSOGRZLWCF4RQVEEPYKWQP4E6WF74P22COZ7OM",
+    "to": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK",
+    "amount": "1000000",
+    "spentAfter": "7000000",
+    "remainingDaily": "3000000",
+    "spentCommitment": "993292096607623592860669164355701076342801171323889362778424547093806685096",
+    "proofMs": 977,
+    "instructions": 39562140,
+    "explorer": "https://stellar.expert/explorer/testnet/tx/d76acd24c74997441f6d875bc8e11b073bde860462cd6843e479daa0264a1ecc",
+    "purpose": "调用数据接口",
+    "source": "agent"
+  }
+}

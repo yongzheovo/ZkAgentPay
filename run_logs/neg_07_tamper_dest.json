@@ -1,0 +1,1 @@
+{"ok":false,"reason":"BadDestBinding","error":"HostError: Error(Auth, InvalidAction) (custom account BadDestBinding #5)","rejected":true,"stage":"simulate2","contractErrorCode":5,"expected":true}

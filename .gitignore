@@ -1,0 +1,10 @@
+node_modules/
+build/
+.venv/
+.env
+*.log
+__pycache__/
+.DS_Store
+contracts/target/
+tools/
+build_keys.json

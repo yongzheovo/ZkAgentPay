@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "network": "testnet",
+  "account": "CDNTRSVXDL4S6FMSDNTSOGRZLWCF4RQVEEPYKWQP4E6WF74P22COZ7OM",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "onchain": {
+    "policyCommitment": "7642832750744812962394061411380813263027287293455785945787917402959857120918",
+    "allowlistRoot": "11819741704321671579058741698417348004088875168922272363292826160492027076537",
+    "zeroSpentCommitment": "14744269619966411208579211824598458697587494354926760081771325075741142829156",
+    "frozen": false,
+    "epoch": {
+      "anchorLedger": 6506716,
+      "epochLedgers": 17280,
+      "currentLedger": 6506803,
+      "spentCommitment": "11194129529996548176253215315355223783707884606213201430277983757477766539808"
+    }
+  },
+  "chain_error": null,
+  "local": {
+    "perTxCap": "5000000",
+    "dailyCap": "10000000",
+    "spent": "8000000",
+    "remainingDaily": "2000000",
+    "nonce": "4",
+    "allowlist": [
+      "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK"
+    ]
+  },
+  "x402": {
+    "resource": "/paid/market-data",
+    "price": "1000000",
+    "payee": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK"
+  },
+  "llm": {
+    "enabled": true,
+    "url": "http://127.0.0.1:11434",
+    "model": "qwen3vl-8b:latest"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "stage": "resource",
+  "intent": {
+    "payee": null,
+    "amount_usdc": null,
+    "purpose": "购买市场数据",
+    "parser": "ollama:qwen3vl-8b:latest"
+  },
+  "challenge": {
+    "x402Version": 2,
+    "error": "X-PAYMENT header is required",
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "stellar:testnet",
+        "asset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+        "amount": "1000000",
+        "payTo": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK",
+        "resource": "/paid/market-data",
+        "description": "ZkAgentPay demo market-data API (one paid call)",
+        "mimeType": "application/json",
+        "maxTimeoutSeconds": 120,
+        "extra": {
+          "name": "USDC",
+          "version": "2"
+        }
+      }
+    ]
+  },
+  "payment": {
+    "ok": true,
+    "txHash": "7974a0ae5dfe513ab1f58435c9d821908961ad2748bd8c8743026dd234e87490",
+    "status": "SUCCESS",
+    "ledger": 6506796,
+    "from": "CDNTRSVXDL4S6FMSDNTSOGRZLWCF4RQVEEPYKWQP4E6WF74P22COZ7OM",
+    "to": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK",
+    "amount": "1000000",
+    "spentAfter": "8000000",
+    "remainingDaily": "2000000",
+    "spentCommitment": "11194129529996548176253215315355223783707884606213201430277983757477766539808",
+    "proofMs": 697,
+    "instructions": 39562140,
+    "explorer": "https://stellar.expert/explorer/testnet/tx/7974a0ae5dfe513ab1f58435c9d821908961ad2748bd8c8743026dd234e87490",
+    "purpose": "购买市场数据",
+    "source": "x402"
+  },
+  "resource": {
+    "ok": true,
+    "resource": "/paid/market-data",
+    "settlement": {
+      "txHash": "7974a0ae5dfe513ab1f58435c9d821908961ad2748bd8c8743026dd234e87490",
+      "network": "stellar:testnet",
+      "payTo": "GAZPV3MRYCWYHFGO4GKC3AI3OJ4EDHBPUJ5D4Q7NPTBLLLHJKNKCSCHK",
+      "amount": "1000000",
+      "asset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+    },
+    "data": {
+      "note": "DEMO DATA",
+      "pair": "XLM/USDC",
+      "price": "0.1842",
+      "confidence": 0.91
+    }
+  }
+}

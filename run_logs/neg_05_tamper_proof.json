@@ -1,0 +1,1 @@
+{"ok":false,"reason":"BadProof","error":"HostError: Error(Auth, InvalidAction) (custom account BadProof #2)","rejected":true,"stage":"simulate2","contractErrorCode":2,"expected":true}
